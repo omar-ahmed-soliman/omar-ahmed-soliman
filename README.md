@@ -1,35 +1,35 @@
-# Omar Ahmed
+# Hi, I'm Omar Ahmed
 
-**Customer Support & Client Operations Specialist | Arabic-English | Remote**
+**Customer support and client operations, in Arabic and English — based in Cairo, open to remote work.**
 
-I am based in Cairo, Egypt, and I specialize in customer support and client operations. My work centers on clear communication, reliable follow-through, and making sure clients receive accurate, timely answers.
+The part of my work I care about most is the moment a complicated situation starts to feel manageable again. A client is waiting, the details are tangled, and someone needs to bring calm, clarity, and a clear next step. That is usually where I do my best work.
 
-I handle customer support inquiries, escalations, and quotations. That includes understanding what the client needs, coordinating the right information, following up until the request is resolved, and keeping communication professional and transparent at every step.
+To me, a closed ticket is not always the same as a reassured client. I want the person on the other side to know what happened, what happens next, and that someone is genuinely keeping track — not just passing their request along and hoping for the best.
 
-I have processed more than 1,400 RFQs, working carefully with request details, quotation preparation, and client follow-up. This volume has strengthened my attention to detail, prioritization, and consistency under busy workloads.
+## Where I'm at my best
 
-I build and maintain Excel-based systems to organize workflows, track requests and follow-ups, and support clear reporting. Well-structured spreadsheets help me keep work visible, reduce missed steps, and give clients and colleagues dependable updates.
+**Escalations, without the drama.** When something has gone wrong or a client is frustrated, I listen first, separate the real urgency from the noise, and explain the way forward in plain language. People can accept difficult news much more easily when they feel heard and know they have not been forgotten.
 
-I use AI tools daily to draft and refine messages, summarize information, organize work, and improve speed and consistency. I review AI-assisted output carefully before using it, so the final communication remains accurate, appropriate, and human.
+**Quotations that respect the details.** A small missing detail today can become a delay, a misunderstanding, or an unhappy client tomorrow. I take care to understand the request properly, check what needs checking, and prepare quotations that are accurate, clear, and easy for the client to act on.
 
-I communicate professionally in both Arabic and English, adapting tone and detail to the client and the situation. This helps me support Arabic- and English-speaking clients clearly and build trust across both languages.
+**Follow-through people can feel.** I do not like loose ends. I track open items, follow up at the right time, and close the loop when something is resolved — so clients do not have to chase me for an update I already promised them.
 
-## What I focus on
+## A couple of proof points
 
-- Customer support and client operations
+I have processed more than 1,400 RFQs, working through request details, quotation preparation, and client follow-up. Behind that number are 1,400 moments where someone was waiting for an answer they could rely on, and that is how I try to treat every new request that lands with me.
 
-- Escalations and issue follow-through
+I also suggested adding Arabic support to TensorPass, and that suggestion was implemented. It is a good example of how I work: notice where the experience could feel easier for real users, and speak up with a practical idea that helps.
 
-- Quotations and RFQ processing
+## The tools behind the calm
 
-- Excel-based tracking, workflow, and reporting systems
+I build and maintain Excel-based systems to organize workflows, track requests and follow-ups, and support clear reporting. If something matters, it should not live only in someone's memory — a well-structured system keeps the work visible and makes dependable updates possible.
 
-- Arabic-English client communication
+I use AI tools daily to draft and refine messages, summarize information, and organize my work. I review everything carefully before it reaches a client, because the technology can help me move faster, but the judgment — and the tone — should stay human.
 
-- Practical, reviewed use of AI tools in daily work
+## Let's talk
 
-## Open to remote opportunities
+I communicate professionally in both Arabic and English, adapting my tone and level of detail to the client and the situation. Whichever language we are speaking, the goal is the same: clarity, trust, and no surprises.
 
-I am open to remote opportunities in customer support and client operations where clear communication, dependable follow-up, and organized systems matter.
+I am open to remote opportunities in customer support and client operations, especially where clear communication, ownership, and dependable follow-through matter.
 
-**Connect with me on [LinkedIn](https://www.linkedin.com/in/omar-ahmed-soliman/).**
+If that sounds like the kind of person your team needs, I would be glad to connect: [LinkedIn](https://www.linkedin.com/in/omar-ahmed-soliman/)
