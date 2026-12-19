@@ -1,37 +1,43 @@
-# Hi, I'm Omar Ahmed
+# Omar Ahmed — Customer Support & Client Operations Specialist
 
-**Customer support and client operations, in Arabic and English — based in Cairo, open to remote work.**
+**Arabic–English · Cairo · Remote**
 
-The part of my work I care about most is the moment a complicated situation starts to feel manageable again. A client is waiting, the details are tangled, and someone needs to bring calm, clarity, and a clear next step. That is usually where I do my best work.
+I help clients move from uncertainty to a clear next step, with calm communication, careful attention to detail, and dependable follow-through.
 
-To me, a closed ticket is not always the same as a reassured client. I want the person on the other side to know what happened, what happens next, and that someone is genuinely keeping track — not just passing their request along and hoping for the best.
+## Currently
 
-## Where I'm at my best
+- Handling escalations with patience, clear explanations, and realistic next steps.
 
-**Escalations, without the drama.** When something has gone wrong or a client is frustrated, I listen first, separate the real urgency from the noise, and explain the way forward in plain language. People can accept difficult news much more easily when they feel heard and know they have not been forgotten.
+- Preparing accurate quotations and following through on client requests.
 
-**Quotations that respect the details.** A small missing detail today can become a delay, a misunderstanding, or an unhappy client tomorrow. I take care to understand the request properly, check what needs checking, and prepare quotations that are accurate, clear, and easy for the client to act on.
-
-**Follow-through people can feel.** I do not like loose ends. I track open items, follow up at the right time, and close the loop when something is resolved — so clients do not have to chase me for an update I already promised them.
-
-## A couple of proof points
-
-I have processed more than 1,400 RFQs, working through request details, quotation preparation, and client follow-up. Behind that number are 1,400 moments where someone was waiting for an answer they could rely on, and that is how I try to treat every new request that lands with me.
-
-I also suggested adding Arabic support to TensorPass, and that suggestion was implemented. It is a good example of how I work: notice where the experience could feel easier for real users, and speak up with a practical idea that helps.
-
-## The tools behind the calm
-
-I build and maintain Excel-based systems to organize workflows, track requests and follow-ups, and support clear reporting. If something matters, it should not live only in someone's memory — a well-structured system keeps the work visible and makes dependable updates possible.
-
-I use AI tools daily to draft and refine messages, summarize information, and organize my work. I review everything carefully before it reaches a client, because the technology can help me move faster, but the judgment — and the tone — should stay human.
+- Tracking open items so clients do not have to chase for updates.
 
 I also contribute to Arabic AI training and evaluation, reviewing model responses and helping improve how AI understands Egyptian Arabic.
 
-## Let's talk
+I am open to remote opportunities in customer support and client operations.
 
-I communicate professionally in both Arabic and English, adapting my tone and level of detail to the client and the situation. Whichever language we are speaking, the goal is the same: clarity, trust, and no surprises.
+## Proof points
 
-I am open to remote opportunities in customer support and client operations, especially where clear communication, ownership, and dependable follow-through matter.
+- **More than 1,400 RFQs processed**, working through request details, quotation preparation, and client follow-up.
 
-If that sounds like the kind of person your team needs, I would be glad to connect: [LinkedIn](https://www.linkedin.com/in/omar-ahmed-soliman/)
+- **Arabic access for TensorPass:** I raised [TensorPass issue #447](https://github.com/tensorpass/aiconnect/issues/447) after finding that the Arabic interface could not be reached on tensorpass.app. The issue was closed as completed after the Arabic panel was implemented.
+
+- **Regional Arabic locales:** I filed [TensorPass issue #776](https://github.com/tensorpass/aiconnect/issues/776) to ask that regional locale tags such as ar-EG and ar-SA enable the existing Arabic interface and right-to-left layout instead of falling back to English.
+
+## Tools
+
+**Operations and tracking**
+
+Excel-based systems for organizing workflows, tracking requests and follow-ups, and supporting clear reporting.
+
+**Communication and AI**
+
+AI tools for drafting and refining messages, summarizing information, and organizing work — with careful human review before anything reaches a client.
+
+**Languages**
+
+Professional communication in Arabic and English, adapting tone and detail to the client and the situation.
+
+## Contact
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/omar-ahmed-soliman/)
