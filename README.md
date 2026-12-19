@@ -26,6 +26,8 @@ I build and maintain Excel-based systems to organize workflows, track requests a
 
 I use AI tools daily to draft and refine messages, summarize information, and organize my work. I review everything carefully before it reaches a client, because the technology can help me move faster, but the judgment — and the tone — should stay human.
 
+I also contribute to Arabic AI training and evaluation, reviewing model responses and helping improve how AI understands Egyptian Arabic.
+
 ## Let's talk
 
 I communicate professionally in both Arabic and English, adapting my tone and level of detail to the client and the situation. Whichever language we are speaking, the goal is the same: clarity, trust, and no surprises.
