@@ -1,43 +1,27 @@
-# Omar Ahmed — Customer Support & Client Operations Specialist
+# Omar Ahmed — Arabic Product Testing, AI Evaluation & Chatbots
 
-**Arabic–English · Cairo · Remote**
+Arabic–English · Cairo, Egypt · Remote
 
-I help clients move from uncertainty to a clear next step, with calm communication, careful attention to detail, and dependable follow-through.
+I test websites, support platforms and AI products from the Arabic-speaking user's point of view — checking language, right-to-left layout, numbers, punctuation and the full user journey — then report what I find with clear examples and proof links.
 
-## Currently
+## What I do
 
-- Handling escalations with patience, clear explanations, and realistic next steps.
-
-- Preparing accurate quotations and following through on client requests.
-
-- Tracking open items so clients do not have to chase for updates.
-
-I also contribute to Arabic AI training and evaluation, reviewing model responses and helping improve how AI understands Egyptian Arabic.
-
-I am open to remote opportunities in customer support and client operations.
+- **Arabic and RTL product testing:** I review interfaces, help centers and chat widgets in Arabic, reproduce issues, and file precise reports that teams can act on.
+- **AI training and evaluation:** I contribute to Arabic AI training and evaluation, reviewing model responses and helping improve how AI understands Egyptian Arabic.
+- **Chatbots and support automation:** I build and test Arabic chat flows for quotes, technical support, pricing questions and human handoff, with a way back to the main choices at every step.
+- **Client operations background:** I bring a customer-operations mindset to testing — 1,400+ quotations handled end to end — so I judge products by whether real users can finish their task.
 
 ## Proof points
 
-- **More than 1,400 RFQs processed**, working through request details, quotation preparation, and client follow-up.
-
-- **Arabic access for TensorPass:** I raised [TensorPass issue #447](https://github.com/tensorpass/aiconnect/issues/447) after finding that the Arabic interface could not be reached on tensorpass.app. The issue was closed as completed after the Arabic panel was implemented.
-
+- **Implemented suggestion:** I reported that the Arabic interface in [TensorPass issue #447](https://github.com/tensorpass/aiconnect/issues/447) could not be reached; the team implemented browser-language detection including Arabic and RTL, and closed it as completed.
 - **Regional Arabic locales:** I filed [TensorPass issue #776](https://github.com/tensorpass/aiconnect/issues/776) after finding that regional tags such as ar-EG and ar-SA fell back to English. It was closed as completed after regional tags were made to enable the existing Arabic interface and right-to-left layout.
+- **Arabic defect report:** I documented a reversed, unreadable Arabic category description in the [Chatwoot Arabic help center](https://github.com/chatwoot/chatwoot/issues/17160), with a screenshot and the corrected Arabic text.
+- **Live Arabic chatbot demo:** I built and published an [Arabic customer-support chatbot](https://typebot.co/my-typebot-tck8qby) covering quote requests, technical support, pricing and human handoff, in full right-to-left layout.
 
-## Tools
+## Tools I work with
 
-**Operations and tracking**
-
-Excel-based systems for organizing workflows, tracking requests and follow-ups, and supporting clear reporting.
-
-**Communication and AI**
-
-AI tools for drafting and refining messages, summarizing information, and organizing work — with careful human review before anything reaches a client.
-
-**Languages**
-
-Professional communication in Arabic and English, adapting tone and detail to the client and the situation.
+Typebot · Chatwoot · GitHub · HubSpot · Excel · Google Workspace
 
 ## Contact
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/omar-ahmed-soliman/)
+[LinkedIn](https://www.linkedin.com/in/omar-ahmed-soliman/)
