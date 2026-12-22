@@ -22,7 +22,7 @@ I am open to remote opportunities in customer support and client operations.
 
 - **Arabic access for TensorPass:** I raised [TensorPass issue #447](https://github.com/tensorpass/aiconnect/issues/447) after finding that the Arabic interface could not be reached on tensorpass.app. The issue was closed as completed after the Arabic panel was implemented.
 
-- **Regional Arabic locales:** I filed [TensorPass issue #776](https://github.com/tensorpass/aiconnect/issues/776) to ask that regional locale tags such as ar-EG and ar-SA enable the existing Arabic interface and right-to-left layout instead of falling back to English.
+- **Regional Arabic locales:** I filed [TensorPass issue #776](https://github.com/tensorpass/aiconnect/issues/776) after finding that regional tags such as ar-EG and ar-SA fell back to English. It was closed as completed after regional tags were made to enable the existing Arabic interface and right-to-left layout.
 
 ## Tools
 
