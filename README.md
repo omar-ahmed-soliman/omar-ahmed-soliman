@@ -17,6 +17,7 @@ I test websites, support platforms and AI products from the Arabic-speaking user
 - **Regional Arabic locales:** I filed [TensorPass issue #776](https://github.com/tensorpass/aiconnect/issues/776) after finding that regional tags such as ar-EG and ar-SA fell back to English. It was closed as completed after regional tags were made to enable the existing Arabic interface and right-to-left layout.
 - **Arabic defect report:** I documented a reversed, unreadable Arabic category description in the [Chatwoot Arabic help center](https://github.com/chatwoot/chatwoot/issues/17160), with a screenshot and the corrected Arabic text.
 - **Live Arabic chatbot demo:** I built and published an [Arabic customer-support chatbot](https://typebot.co/my-typebot-tck8qby) covering quote requests, technical support, pricing and human handoff, in full right-to-left layout.
+- Reproduced and reported Arabic defects in Dify Cloud: confirmed Arabic keyword search returns zero results in Economical indexing, and filed the Tunisian-only Arabic console locale with its RTL clipping issues. https://github.com/langgenius/dify/issues/49289
 
 ## Tools I work with
 
