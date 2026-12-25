@@ -18,6 +18,7 @@ I test websites, support platforms and AI products from the Arabic-speaking user
 - **Arabic defect report:** I documented a reversed, unreadable Arabic category description in the [Chatwoot Arabic help center](https://github.com/chatwoot/chatwoot/issues/17160), with a screenshot and the corrected Arabic text.
 - Built and tested a live bilingual (Arabic RTL / English LTR) customer-support chatbot demo for a fictional company, Novatech, covering prices, technical-support triage, quote requests, human handoff, and a free-text question branch, with validated Egyptian phone and email inputs, a WhatsApp refusal exit, back navigation, and a reference number at the end. Try it: https://typebot.co/my-typebot-tck8qby?v=2
 - Reproduced and reported Arabic defects in Dify Cloud: confirmed Arabic keyword search returns zero results in Economical indexing, and filed the Tunisian-only Arabic console locale with its RTL clipping issues. https://github.com/langgenius/dify/issues/49289
+- Tested Arabic content in the Activepieces automation builder and reported a bidirectional rendering bug: mixed Arabic/English step names truncate and scramble, and mapping inputs displace quotes and braces, making Arabic flows hard to read and edit. https://github.com/activepieces/activepieces/issues/18628
 
 ## Tools I work with
 
